@@ -1,4 +1,4 @@
-## HI.
+## HELLO 🖐️
 
 I’m currently learnin **TypeScript** and **Luau**.
 
