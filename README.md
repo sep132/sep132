@@ -1,25 +1,20 @@
-## HELLO 🖐️
+## Hello, I'm sep132
 
-I’m currently learnin **TypeScript** and **Luau**.
+I'm currently learning **TypeScript** and **Luau**.
 
-### I began my coding journey in 2025, took a break in 2026 due to **burnout**, and recently jumped back in a few weeks ago.
+### Tech stack
 
-# My lang 😶‍🌫️
+| | What it is | Status |
+| :-- | :-- | :-- |
+| **TypeScript** | JavaScript with static types | Learning |
+| **Luau** | Roblox's scripting language, based on Lua | Learning |
+| **Roblox Studio** | The editor for building Roblox experiences | Using with Luau |
 
-[![My Skills](https://skillicons.dev/icons?i=,ts,robloxstudio,lua)](https://skillicons.dev)
+### Journey
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=sep132)](https://github.com/anuraghazra/github-readme-stats)
-<!--
-**sep132/sep132** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **2025** – Started coding
+- **2026** – Took a break due to burnout, then came back
 
-Here are some ideas to get you started:
+### GitHub stats
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![sep132's GitHub stats](https://github-readme-stats.vercel.app/api?username=sep132&hide_title=true&hide_border=true&show_icons=false&bg_color=00000000&text_color=808080&ring_color=808080)](https://github.com/anuraghazra/github-readme-stats)
