@@ -1,6 +1,6 @@
 <div align="center">
 
-### sep132
+<picture><source media="(prefers-color-scheme: dark)" srcset="wordmark-dark.svg"><img src="wordmark.svg" alt="sep132"></picture>
 
 learning TypeScript & Luau
 
