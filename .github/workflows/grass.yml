@@ -1,0 +1,28 @@
+name: Update contribution graph
+
+on:
+  schedule:
+    - cron: "17 15 * * *" # 00:17 in Korea
+  workflow_dispatch:
+  push:
+    paths: [scripts/grass.py, .github/workflows/grass.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/grass.py
+        env:
+          LOGIN: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git add grass.svg grass-dark.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update contribution graph"
+          git push
