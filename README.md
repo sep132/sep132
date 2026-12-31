@@ -1,16 +1,19 @@
-## Hello, I'm sep132
+<div align="center">
 
-I'm currently learning **TypeScript** and **Luau**.
+### sep132
 
-### Tech stack
+learning TypeScript & Luau
 
-| | What it is | Status |
-| :-- | :-- | :-- |
-| **TypeScript** | JavaScript with static types | Learning |
-| **Luau** | Roblox's scripting language, based on Lua | Learning |
-| **Roblox Studio** | The editor for building Roblox experiences | Using with Luau |
+<br>
 
-### Journey
+<picture><source media="(prefers-color-scheme: dark)" srcset="icons/typescript-dark.svg"><img src="icons/typescript.svg" width="32" height="32" alt="TypeScript" title="TypeScript"></picture>
+&nbsp;&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="icons/luau-dark.svg"><img src="icons/luau.svg" width="32" height="32" alt="Luau" title="Luau"></picture>
+&nbsp;&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="icons/robloxstudio-dark.svg"><img src="icons/robloxstudio.svg" width="32" height="32" alt="Roblox Studio" title="Roblox Studio"></picture>
 
-- **2025** – Started coding
-- **2026** – Took a break due to burnout, then came back
+<br>
+
+<sub>started 2025 · paused 2026 · back at it</sub>
+
+</div>
